@@ -232,6 +232,8 @@ Allow: /SJCARES-DHIS2/
 Allow: /SJCARES-DHIS2$
 Allow: /cumulative-burden-speed/
 Allow: /cumulative-burden-speed$
+Allow: /SHEENA/
+Allow: /SHEENA$
 Disallow: /
 
 # 3. Everyone else (ordinary search engines): as before. The line below is the content signal
