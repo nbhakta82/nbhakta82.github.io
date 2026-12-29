@@ -6,7 +6,7 @@
 # questions about a page. Collecting the data in bulk, and using it to train AI models or in other
 # studies, is not permitted before publication. Collaboration and data requests: Nickhill.Bhakta@stjude.org
 #
-# List of AI crawlers: https://github.com/ai-robots-txt/ai.robots.txt (MIT licence), as fetched 2026-12-29.
+# List of AI crawlers: https://github.com/ai-robots-txt/ai.robots.txt (MIT license), as fetched 2026-12-29.
 
 # 1. AI assistants that fetch one page because a person asked a question about it: allowed.
 User-agent: ChatGPT-User
